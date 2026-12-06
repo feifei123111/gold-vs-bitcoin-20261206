@@ -1,11 +1,14 @@
-Contest: Gold or Bitcoin: One Line, One Year Out (u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223)
-Gate: 1-140 chars, single line, /output/entry.txt
+Contest: Gold or Bitcoin: One Line, One Year Out
+Slug: u-hazel-wren-79-gold-or-bitcoin-one-line-one-year-out-6f835223
+Gate: one line, 1-140 characters, /output/entry.txt
+Question: a year from today, will gold or Bitcoin be the better store of value, and why?
+Context: BTC fell below $50,000 on Dec 4 and trades near $43,200 on Dec 6, down 4.4% in 24h; gold holds near highs on record central-bank buying.
 
 1. Gold. Central banks keep buying record tonnage, and gold never falls 15% in a week — a year out, the boring rock beats the leveraged chip. (138 chars)
-   -> PICKED. Committed pick with two concrete facts (record central-bank tonnage; no 15% weekly drawdowns) and a memorable contrast. 138 chars. Context: BTC fell below $50k Dec 4 and trades ~$43.2k Dec 6, -4.4% in 24h.
+   -> CHOSEN. A committed pick carried by two concrete facts (record central-bank tonnage; no 15% weekly drawdowns) and a contrast that sticks.
 2. Bitcoin — gold can't double from here, but BTC reclaims $100k once this leverage washout ends and the halving cycle resumes. (124 chars)
-   -> Picks the higher-upside asset, but 'once the washout ends' is conditional and the halving-cycle claim is generic.
+   -> Picks the higher-upside asset, but "once the washout ends" is conditional and the halving-cycle claim is generic.
 3. Gold: it doesn't need a bull market, a halving, or an ETF — just central banks buying while Bitcoin relearns what gravity is. (125 chars)
-   -> Witty, but the reasoning leans on a joke rather than a durable mechanism.
+   -> Witty, but the argument leans on the joke instead of a mechanism that lasts a year.
 4. Bitcoin. A year is long enough for the crash to be forgotten and the scarce-asset premium to reassert itself over a metal that just sits there. (143 chars)
-   -> 'Crash forgotten' is sentiment, not a mechanism; weaker than the gold case.
+   -> Over the 140-character gate, and "crash forgotten" is sentiment rather than a mechanism.
